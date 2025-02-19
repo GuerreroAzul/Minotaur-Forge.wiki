@@ -1,6 +1,6 @@
-## Conocimientos básicos
+## 1.Conocimientos básicos
 
-### 1. Que es BASH?
+### 1.1 Que es BASH?
 
 **NU Bash** o simplemente Bash (Bourne-again shell) es un intérprete de comandos y un lenguaje de programacion en scripts utilizado principalmenteen **GNU/Linux** y **Mac OS X**.
 
