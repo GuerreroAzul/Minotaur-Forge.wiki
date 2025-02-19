@@ -1,1 +1,3 @@
-Welcome to the Minotaur-Forge wiki!
+# Welcome to the Minotaur-Forge wiki!
+
+[Script PLayOnLinux](WikiPage)
