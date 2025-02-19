@@ -1,1 +1,1 @@
-# **[:books: Script PlayOnLinux](https://github.com/GuerreroAzul/Minotaur-Forge/wiki/Script-PlayOnLinux)**
+**[:books: Script PlayOnLinux](https://github.com/GuerreroAzul/Minotaur-Forge/wiki/Script-PlayOnLinux)**
