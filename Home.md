@@ -1,3 +1,3 @@
-# Welcome to the Minotaur-Forge wiki!
+Welcome to the Minotaur-Forge wiki!
 
-[Script PLayOnLinux](WikiPage)
+[Script PLayOnLinux](https://github.com/GuerreroAzul/Minotaur-Forge/wiki/Script-PlayOnLinux)
